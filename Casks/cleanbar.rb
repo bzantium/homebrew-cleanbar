@@ -1,6 +1,6 @@
 cask "cleanbar" do
   version "1.0.0"
-  sha256 "a98ffbf77af53df04ecc63669334548fd677f4fe5efe18fe64fff4bfdd795ebc"
+  sha256 "aeb9c0c8c1f8e36c32c1545713af14df5b24d0f52d0ce43b41fadbbc4e029cbe"
 
   url "https://github.com/bzantium/cleanbar/releases/download/v#{version}/CleanBar.zip"
   name "CleanBar"
